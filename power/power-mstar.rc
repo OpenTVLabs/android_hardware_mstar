@@ -1,0 +1,5 @@
+service vendor.power-mstar /vendor/bin/hw/android.hardware.power-service.mstar
+    class hal
+    user system
+    group system wakelock input oem_2998
+    capabilities BLOCK_SUSPEND
