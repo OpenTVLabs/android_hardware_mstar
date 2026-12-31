@@ -1,0 +1,9 @@
+// SPDX-License-Identifier: Apache-2.0
+cc_library_shared {
+    name: "memtrack.m7332",
+    vendor: true,
+    relative_install_path: "hw",
+    srcs: ["memtrack.c"],
+    header_libs: ["libhardware_headers"],
+    cflags: ["-Wall", "-Wextra", "-Werror"],
+}
