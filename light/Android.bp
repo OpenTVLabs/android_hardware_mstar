@@ -1,0 +1,14 @@
+// SPDX-License-Identifier: Apache-2.0
+cc_binary {
+    name: "android.hardware.lights-service.mstar",
+    vendor: true,
+    relative_install_path: "hw",
+    init_rc: ["lights-mstar.rc"],
+    srcs: ["Lights.cpp"],
+    shared_libs: [
+        "android.hardware.light-ndk_platform",
+        "libbase",
+        "libbinder_ndk",
+    ],
+    cflags: ["-Wall", "-Wextra", "-Werror"],
+}
