@@ -1,0 +1,8 @@
+cc_library_shared {
+    name: "android.hardware.health@2.1-impl.mstar",
+    stem: "android.hardware.health@2.0-impl-2.1-mstar",
+    vendor: true,
+    recovery_available: true,
+    defaults: ["android.hardware.health@2.1-impl-defaults"],
+    srcs: ["Health.cpp"],
+}
